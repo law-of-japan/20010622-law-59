@@ -1,0 +1,76 @@
+schemaVersion: loj-rebuild/v1alpha1
+record:
+  id: 20010622-law-59
+legacy:
+  repository: https://github.com/law-of-japan/20010622-law-59
+  frozenAt: e2ac71022c179ac0702b3a6796fa5fab997e0d7a
+sourceChecks:
+- source: src-kanpo-20010622
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁
+  note: 2026-12-05に図書館で印刷・スキャンした頁（祝日法リポジトリで保存したもの）を閲覧。7頁の法律欄に、公布文から附則・副署まで本法の全文がある。網点の印刷で、項番号の幅と「祝」の字体は確定できない（字体注記）。御署名原本とは照合していない。
+mappings:
+- commit: 55343a2bd9c7b83cc906747b24869cfc70f1b7e8
+  revisions: []
+  verification:
+    state: confirmed
+    reason: リポジトリ作成時のcommitで、README.mdだけを含み本文を含まない
+- commit: e2ac71022c179ac0702b3a6796fa5fab997e0d7a
+  revisions:
+  - 8zqgg4qh
+  - m8w9q2n0
+  verification:
+    state: unverified
+    reason: 旧masterの先端（凍結点）。制定時の本文を記入したcommit。制定時の本文は各版で同じなので、すべてに対応する。原典と旧本文の全文・全字体の完全照合は未了
+pending: []
+differences:
+- revision: 8zqgg4qh
+  class: structure
+  node: 20010622-law-59/main
+  note: 旧本文は本則の前に題名「国民の祝日に関する法律及び老人福祉法の一部を改正する法律」の見出しを置いている。題名は版パッケージのlaw.yamlに書き、本文に見出しとして置かない
+  legacy:
+    commit: e2ac71022c179ac0702b3a6796fa5fab997e0d7a
+    path: article.md
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁 題名
+  verification:
+    state: confirmed
+- revision: 8zqgg4qh
+  class: structure
+  node: 20010622-law-59/main/article/1/paragraph/1
+  note: 旧本文は被改正法の名称に祝日法のリポジトリへのリンクを付けている。原典にないリンクは版に入れない
+  legacy:
+    commit: e2ac71022c179ac0702b3a6796fa5fab997e0d7a
+    path: article.md
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁
+  verification:
+    state: confirmed
+- revision: 8zqgg4qh
+  class: structure
+  node: 20010622-law-59/main/article/2/paragraph/1/amendment/1
+  note: 旧本文は改める条を、改正内容として区別せずMarkdownの字下げのコードブロックで書き、項番号を第一項を含めて「1.」〜「3.」としている。条の見出しの書き方（「第五条（老人の日及び老人週間）」）は同じ
+  legacy:
+    commit: e2ac71022c179ac0702b3a6796fa5fab997e0d7a
+    path: article.md
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁
+  verification:
+    state: confirmed
+- revision: 8zqgg4qh
+  class: structure
+  node: 20010622-law-59/supplement/original
+  note: 旧本文は附則の前に題名の見出しを置き、附則の見出しを「附　則（平成一三年六月二二日法律第五十九号）」として法令番号を加えている。原典の見出しは「附　則」だけ
+  legacy:
+    commit: e2ac71022c179ac0702b3a6796fa5fab997e0d7a
+    path: supplementary_provision.md
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁 附則
+  verification:
+    state: confirmed
