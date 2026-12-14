@@ -1,0 +1,50 @@
+schemaVersion: loj-glyphs/v1alpha1
+revision: 8zqgg4qh
+notes:
+- id: g1
+  node: 20010622-law-59/main/article/2/paragraph/1/amendment/1/content/article/5/paragraph/2
+  field: display
+  offset: 0
+  recorded: ２
+  kind: ambiguous
+  candidates:
+  - '2'
+  - ２
+  basis: provisional
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁
+  verification:
+    state: unverified
+    reason: 官報情報検索サービスの印刷のスキャンでは、縦組みの項番号の幅を確定できない。祝日法の版の注記と同じく全角を仮置き。
+- id: g2
+  node: 20010622-law-59/main/article/2/paragraph/1/amendment/1/content/article/5/paragraph/3
+  field: display
+  offset: 0
+  recorded: ３
+  kind: ambiguous
+  candidates:
+  - '3'
+  - ３
+  basis: provisional
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁
+  verification:
+    state: unverified
+    reason: 官報情報検索サービスの印刷のスキャンでは、縦組みの項番号の幅を確定できない。祝日法の版の注記と同じく全角を仮置き。
+- id: g3
+  node: 20010622-law-59/main/article/1/paragraph/1
+  offset: 3
+  recorded: 祝
+  kind: ambiguous
+  candidates:
+  - 祝
+  - 祝
+  basis: unifiedDefault
+  evidence:
+  - source: src-kanpo-20010622
+    locator: 7頁
+  verification:
+    state: unverified
+    reason: 官報情報検索サービスの印刷のスキャンを参照。網点の印刷で細部の字体を確定できない。本文中のほかの「祝」も同じく統合漢字を置いた。
